@@ -36,6 +36,18 @@ docker build –t <imagename:tag> <directory>
 
 Try exposing it on a different port – the instructions say 8080, but try 3500 or something else. If you visit localhost:3500/test.html you should see your page!
 
+8.  Let’s now see how to bring up a bash shell so we can see what’s going on inside the container: 
+```js
+docker run –it myfirstimage /bin/bash 
+```
+or (if bash doesn't come with the image):
+
+```js
+docker run –it myfirstimage /bin/sh 
+```
+
+Often, you will want to step inside your container to see what’s going on. This is how you would do that!
+
 
 
 
