@@ -48,7 +48,7 @@ docker run –it myfirstimage /bin/sh
 
 Often, you will want to step inside your container to see what’s going on. This is how you would do that!
 
-
+9. Go inside the `/usr/local/apache2/htdocs` directory and you should see the test.html file that you just copied over!
 
 
 
