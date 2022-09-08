@@ -14,12 +14,11 @@ Remember: A Dockerfile is a text document that contains all the commands a user 
 
 
 Let’s take these steps:
-1. Create a file named Dockerfile
-1. You can do this anywhere really, don’t technically need a repo – best to create a folder
-2. Inherit from the base Apache image we just pulled – simply use “FROM httpd:latest”
-3. Add a file named test.html so that we can give Apache something to actually serve up instead of the “it works!” text. The test.html would be our “application code” in a real application.
+1. Create a folder locally which you can call `k8sdocker`, and then create a file named `Dockefile` - note that there should be no extension for this file.  As long as Docker desktop is up and running, the docker daemon will be able to read that file. 
+2. Inside the Dockerfile, inherit from the base Apache image we just pulled – simply put `FROM httpd:latest` as the first line in the Dockerfile.  That line tells Docker to use Apache as our base image, what we will essentially build on top of.
+3. Inside the `k8sdocker` folder, add a file named test.html so that we can give Apache something to actually serve up instead of the “it works!” text. The test.html would be our “application code” in a real application.
 
-4. Put this as the first line in the Dockerfile:
+4. Put this as the second line in the Dockerfile - this line:
 ```js
 COPY ./test.html /usr/local/apache2/htdocs/
 ```
